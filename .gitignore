@@ -1,0 +1,28 @@
+# Données patients : jamais dans le dépôt (même anonymisées)
+*.csv
+data/*
+!data/.gitkeep
+
+# Dépendances
+node_modules/
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Build front
+dist/
+
+# Secrets
+.env
+
+# Système / éditeur
+.DS_Store
+.vscode/
+.idea/
+
+# Exemple fictif versionné
+!exemples/rdv_exemple.csv
